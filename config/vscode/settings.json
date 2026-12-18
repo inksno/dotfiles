@@ -113,4 +113,5 @@
   "claudeCode.hideOnboarding": true,
   "diffEditor.maxComputationTime": 0,
   "claudeCode.useTerminal": true,
+  "claudeCode.newLook": true,
 }

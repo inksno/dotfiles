@@ -38,6 +38,7 @@ adopt = true
 "brew-cask:font-noto-sans-glagolitic" = "latest"
 "brew-cask:font-noto-sans-gothic" = "latest"
 "brew-cask:font-noto-sans-mongolian" = "latest"
+"brew-cask:font-noto-sans-mono" = "latest"
 "brew-cask:font-noto-sans-ogham" = "latest"
 "brew-cask:font-noto-sans-old-persian" = "latest"
 "brew-cask:font-noto-sans-psalter-pahlavi" = "latest"
@@ -58,6 +59,7 @@ adopt = true
 "brew-cask:ghostty" = "latest"
 "brew-cask:iina" = "latest"
 "brew-cask:intellij-idea" = "latest"
+"brew-cask:karabiner-elements" = "latest"
 "brew-cask:katrain" = "latest"
 "brew-cask:kobo" = "latest"
 "brew-cask:musescore" = "latest"
@@ -76,6 +78,7 @@ dotfiles.default_mode = "symlink"
 [dotfiles]
 "~/.claude/settings.json" = { source = "config/claude/settings.json" }
 "~/.codex/config.toml" = { source = "config/codex/config.toml" }
+"~/.config/karabiner/karabiner.json" = { source = "config/karabiner/karabiner.json" }
 "~/.config/mise/config.toml" = { source = "config/mise/config.toml" }
 "~/.config/sheldon/plugins.toml" = { source = "config/sheldon/plugins.toml" }
 "~/.config/starship.toml" = { source = "config/starship.toml" }
