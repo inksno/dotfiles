@@ -3,7 +3,7 @@
   "trailing-spaces.trimOnSave": true,
   "redhat.telemetry.enabled": true,
   "svg.preview.mode": "svg",
-  "editor.fontFamily": "JuliaMono, 'JetBrainsMono Nerd Font', 'Noto Sans Mono', monospace, 'Noto Sans', 'Noto Sans TC', 'NanumMyeongjoOTF YetHangul', Unifont",
+  "editor.fontFamily": "JuliaMono, 'JetBrainsMono Nerd Font', monospace, 'Noto Emoji', 'Noto Sans Mono', 'Noto Sans', 'Noto Sans TC'",
   "liveServer.settings.donotVerifyTags": true,
   "[typst]": {
     "editor.defaultFormatter": "myriad-dreamin.tinymist",
@@ -114,4 +114,5 @@
   "diffEditor.maxComputationTime": 0,
   "claudeCode.useTerminal": true,
   "claudeCode.newLook": true,
+  "window.confirmBeforeClose": "keyboardOnly",
 }
